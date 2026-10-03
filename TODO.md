@@ -32,6 +32,8 @@ These require a deliberate call before downstream work can proceed. None can be 
 
   Also confirmed along the way (still factually useful, kept in memory): Zhongshan is the *only* Tepenian city where the founding nation (China) stayed demographically Primary throughout, unbroken — everywhere else shows demographic displacement from the founding nation. "Soyuz" (previously on record as a Russian city destroyed in the Long Night War) is confirmed defunct/untraced in current canon — don't use that name without re-verifying first. A local clone of InnerTepeniaGDD exists at `/home/kuroskalacs/Documents/Doll-Fi/media/games/Inner Tepenia/InnerTepeniaGDD/` — check that on disk before making web calls.
 
+  **Also blocked on this: a possible "in-between" book**, set after the Long Night War exile into space but before Cryptograph Helix's own opening (~3000s–3100s). The Mars terraforming era (see `CurrentNovelDocs/worldbuilding/history/Mars Terraforming - Ocean and Magnetosphere Timeline (staging).md`, added 2026-09-28) is a strong candidate setting — founding the Mars colonies from scratch, racing the magnetosphere/atmosphere buildup, maybe the actual origin of the DNA Mafias if it predates Book 1. Explicitly *not* a Hungarians-founded-Mars story — user flagged 2026-09-28 that the Hungarians will likely end up a minor faction, and that framing was still pre-Phase-3 single-nation thinking anyway. Wait for the neo-race/neo-culture model above before developing this further; only the setting/timing idea is locked in for now, not who's actually there.
+
 ---
 
 ## High Priority

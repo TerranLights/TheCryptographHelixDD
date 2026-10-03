@@ -8,8 +8,8 @@ At the series' opening, Mars is extensively developed and partially terraformed.
 
 The Martian colonies were founded by refugees from Tepenia whose descendants kept Hungarian cultural identity. City names:
 
-- **New Szolnok** — major city; has been subject to organized crime; home to a GeoCistern (water/resource infrastructure)
-- **Neo-Debrecen** — cultural hub; a talented programmer here gains solar-system fame; a hateful anti-terraforming protester ("Sons of Hephaestus") causes trouble
+- **New Szolnok** — major city; has been subject to organized crime
+- **Neo-Debrecen** — cultural hub; a talented programmer here gains solar-system fame
 - **New Szeged** — near rich iridium deposits; prospectors flock here
 - **New Turku** — a huge stone face was reported carved into nearby mountains during a dust storm, though it couldn't be found after
 - **New Rovaniemi** — developing its own architectural style emphasizing stone surfaces and geometric proportions

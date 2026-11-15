@@ -2,7 +2,7 @@
 
 The Cryptograph Helix is the sequel era to **Inner Tepenia** (~2083–2827). Both are set in the same universe.
 
-> The old notes say "2279 A.D." — **this date is outdated/placeholder.** The correct era is approximately the early 3000s–3100s (deliberately fluid; do not lock a specific year until world-building context demands it).
+> The old notes say "2279 A.D." — **this date is outdated/placeholder.** The correct era is approximately the early 3000s–3100s (deliberately fluid, but with a working anchor of roughly ~3100 as of 2026-11-15 — approximate, not a single locked year; the ~3000s–3100s label stays as the era description).
 
 ## Shared Universe Timeline
 

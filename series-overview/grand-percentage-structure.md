@@ -58,12 +58,12 @@ Identical for every book. Each book = 2,000 pages (Vol 1 = pp.1–1,000, Vol 2 =
 | Theme Stated | 5% | 100 | Vol 1, p.100 |
 | Catalyst | 10% | 200 | Vol 1, p.200 |
 | Break into Two | 20% | 400 | Vol 1, p.400 |
-| Midpoint | 50% | 1,000 | Vol 1, **final page** — always |
+| Midpoint | 50% | ~1,000 | Vol 1, **very shortly before its end** — always |
 | All Is Lost | 75% | 1,500 | Vol 2, p.500 |
 | Break into Three | 80% | 1,600 | Vol 2, p.600 |
 | Closing Image | 100% | 2,000 | Vol 2, final page |
 
-The Midpoint always falls at the exact Vol 1 / Vol 2 break — this is a structural law of the series, not a coincidence.
+The Midpoint always falls very, very shortly before the Vol 1 / Vol 2 break — this is a structural law of the series, not a coincidence. The two volumes are a physical split of one book (paper constraints), and the book is the story unit. Placing the Midpoint just before the split makes structural sense and leaves a cliffhanger that leads directly into the book's Part 2 (author, 2026-11-26).
 
 ---
 

@@ -22,7 +22,7 @@ Use this as the first stop when starting work on a book; use the linked source f
 
 Theme arc: **Privacy** (1–2) → **Ethics** (3–5) → **Power** (6–7). KWML/Freedom's psychological arc and the Monomyth/Harmon mapping run in lockstep with this table — see `themes-and-structure.md` for the full per-book KWML/Harmon/Societal-Cycle values.
 
-Every book: Volume 1 ends at the Midpoint; Volume 2 runs post-Midpoint through the Finale. This is a structural law of the series, not a per-book choice (`grand-percentage-structure.md`).
+Every book: Volume 1 ends very shortly after the Midpoint, on a cliffhanger into Part 2; Volume 2 runs post-Midpoint through the Finale. The two volumes are a physical split of one book; the book is the story unit (author, 2026-11-26). This is a structural law of the series, not a per-book choice (`grand-percentage-structure.md`).
 
 ---
 

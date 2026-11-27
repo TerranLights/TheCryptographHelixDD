@@ -292,4 +292,4 @@
 
 1. **The banishment of the Mafias has two proposed placements**: the Second Pinch Point (Book 5, Vol 1, ≈ p. 680) and Book 5's own Doorway to Act 3 (Vol 2, ≈ p. 600). One event can occupy only one. Whichever is not chosen needs a different event.
 2. **Deferred by the author until more content exists**: up or down at the Midpoint; Freedom's initial error and desire; what becomes of the main opponent at the end.
-3. **Waiting on other work**: the robot cast; the archetype files (review item A7), including Harmon's Find and Return, currently assigned a book later than Harmon's own positions.
+3. **Waiting on other work**: the robot cast (each foreground robot then gets the archetype layer, the method's Step 8, with the number of archetype arcs per character decided for a seven-book series); the archetype files (review item A7), including Harmon's Find and Return, currently assigned a book later than Harmon's own positions.

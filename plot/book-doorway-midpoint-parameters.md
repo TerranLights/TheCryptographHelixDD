@@ -8,7 +8,7 @@ Written 2026-11-26. **Research, not decisions.** Nothing here changes an outline
 
 - **Tags and weights** are the same as in `plot/series-beat-parameters.md`: **[Law]** binding; **[Composite]** adopted (the master, `story-structure-definitions.md`); **[Snyder]**, **[Truby n]**, **[Harmon]**, **[Bell]**, **[Weiland]**, **[Fox]**, **[CDM]** guidance until the author adopts it.
 - **Status:** ✓ met · ◐ partly met or not yet built · ✗ conflicts · ? a question for the author.
-- **Each beat is judged within its own layer** (author, 2026-11-26). These are *book* beats, checked against the book's own structure. Where a series beat lands on or near the same page, it's noted as "same page, separate layers" and nothing more.
+- **Declared separately, satisfied together** (author, 2026-11-27; this replaces the 2026-11-26 reading). These are *book* beats, with parameters declared for the book's own structure. Where a series beat lands on or near the same point, it's noted as "same point, two layers": the event there must satisfy both the book's parameters and the series'.
 - **Continuity limits are a different thing.** A book beat can't depend on something the series hasn't made true yet (for example, self-aware memes before event 4.7). Those limits appear under "cannot be true."
 - **Positions in every book** (2,000 pages; two volumes, a physical split):
 
@@ -97,7 +97,7 @@ Written 2026-11-26. **Research, not decisions.** Nothing here changes an outline
 - **Must be true (book-specific):** the solution to Book 1's own problem appears; whatever forms here is the protagonists' answer, not just an event.
 - **Cannot be true:** the Mafia's founding *also* placed elsewhere. It is currently in three places (review item A5); see Book 2's Doorway below for a fourth piece of evidence.
 - **Status ✗** (A5). Placeholder: "Russian" (`what-stays-and-what-changes.md`).
-- **Same page, separate layers:** ≈ grand 11%, just after the series' Catalyst.
+- **Same point, two layers:** ≈ grand 11%, just after the series' Catalyst. The event there must satisfy both sets.
 
 ### Book 2 — *The Autonomy Allele*
 **Context:** Privacy · Technosurveillance · KWML King → Magician · Mafia Circle 1 (Search: plant-DNA breakthroughs; Earth Law-Enforcement notices the data inconsistencies and hunts the hackers) · László introduced at 2.10 · the piano-key computer arrives.
@@ -114,7 +114,7 @@ Written 2026-11-26. **Research, not decisions.** Nothing here changes an outline
 - **Must be true (book-specific):** the KWML shift from King to Magician (acting on hidden knowledge) is the book's change; the turn from reacting to acting naturally lands here [Harmon]. That's a fit to consider, not a rule, while the archetype files disagree (review item A7).
 - **Candidate from existing material:** the hackers' plant-DNA breakthrough as a **false victory** that the piano-key computer then answers.
 - **Status ◐.**
-- **Same page, separate layers:** near the series' Break into Two (≈ p. 2,800 of the series).
+- **Same point, two layers:** near the series' Break into Two (≈ p. 2,800 of the series). The event there must satisfy both sets.
 
 **Doorway to Act 3 (≈ p. 1,600).** *Current:* empty.
 - **Must be true (book-specific):** a way through Technosurveillance appears.
@@ -135,7 +135,7 @@ Written 2026-11-26. **Research, not decisions.** Nothing here changes an outline
 - **Must be true (book-specific):** stakes rise around Degenerate Hedonism; the Mirror Moment asks what pleasure has made of the protagonist.
 - **Candidate:** the Colombian e-thot's Mirror Moment, the IoT assassination of the innocent Russian man by her own best client. Her arc runs through Books 3 and 4; where that event falls is not fixed.
 - **Status ◐.**
-- **Same page, separate layers:** near the series' First Pinch Point (≈ 37%).
+- **Same point, two layers:** near the series' First Pinch Point (≈ 37%). The event there must satisfy both sets.
 
 **Doorway to Act 3 (≈ p. 1,600).** *Current:* empty.
 - **Status ◐.** No candidate in the existing material yet.
@@ -158,7 +158,7 @@ Written 2026-11-26. **Research, not decisions.** Nothing here changes an outline
   - `factions/memes/overview.md`: the memes organize it, after he develops a framejack antidote, and frame someone carrying rival memes.
 
   They could be reconciled (the memes steering a grieving father, say), but neither file says so. Up or down is undecided.
-- **Same page, separate layers:** this is also the series' Midpoint. The series-level choice of up or down is deferred (author, 2026-11-26); the book's is a separate decision.
+- **Same point, two layers:** this is also the series' Midpoint, so one event must satisfy both sets. The series' choice of up or down is deferred (author, 2026-11-26); the book's is made with it.
 
 **Doorway to Act 3 (≈ p. 1,600).** *Current:* empty.
 - **Must be true (book-specific):** it comes after the Atonement with Responsibility (All Is Lost) and draws its solution from it.
@@ -177,7 +177,7 @@ Written 2026-11-26. **Research, not decisions.** Nothing here changes an outline
 - **Cannot be true:** the truce itself, which is the Finale.
 - **Candidate from existing material:** the all-out inter-Mafia war erupting (Circle 2, Pay).
 - **Status ◐.**
-- **Same page, separate layers:** near the series' Second Pinch Point (≈ 62%).
+- **Same point, two layers:** near the series' Second Pinch Point (≈ 62%). The event there must satisfy both sets.
 
 **Doorway to Act 3 (≈ p. 1,600).** *Current:* empty.
 - **Must be true (book-specific):** it makes the truce reachable.
@@ -192,7 +192,7 @@ Written 2026-11-26. **Research, not decisions.** Nothing here changes an outline
 **Doorway to Act 2 (≈ p. 400).** *Current:* empty.
 - **Candidate from existing material:** the cascade that breaks the truce (Circle 3, Go). It is a chain of events, so the Doorway would be a protagonist's choice within it.
 - **Status ◐.**
-- **Same page, separate layers:** near the series' All Is Lost (≈ Book 6, p. 500).
+- **Same point, two layers:** near the series' All Is Lost (≈ Book 6, p. 500). The event there must satisfy both sets.
 
 **Midpoint (≈ p. 1,000).** *Current:* empty.
 - **Candidate from existing material, a strong fit:** the underling's refusal to kill his mother.

@@ -19,7 +19,7 @@ Written 2026-11-26. **Research, not decisions.** Nothing here changes the outlin
 
 **Positions** use the grand structure: 14,000 pages, 1,000 per volume, 2,000 per book (`grand-percentage-structure.md`). The series is **seven books**, each divided into two volumes because of physical paper constraints (author, 2026-11-26). The author has ruled that alignment only needs to be reasonably close, not page-exact. The composite's percentages (20 / 50 / 75 / 80%) are used throughout; Snyder's own page-to-percent conversions run a little earlier (about 23 / 50 / 68 / 77%).
 
-**Each beat is judged within its own layer (author, 2026-11-26).** A beat in the full series' structure must fit where it falls in the full series; a beat in a single book's structure must fit where it falls in that book. Where a series beat and a book beat land on the same page, each is checked against its own layer's parameters only; neither has to meet the other's.
+**Declared separately, satisfied together (author, 2026-11-27; this replaces the 2026-11-26 reading).** A beat in the full series' structure has its own parameters, declared for where it falls in the full series; a beat in a single book's structure has its own, declared for where it falls in that book. Neither list is written in terms of the other. But where a series beat and a book beat land on the same point, exactly or reasonably close, the one event that fills it must satisfy **both** sets.
 
 ---
 
@@ -121,7 +121,7 @@ Written 2026-11-26. **Research, not decisions.** Nothing here changes the outlin
 
 **Status ?** Unassigned at the grand level. The series map's Disturbance, "Earthtech's spying on people becomes known," is a candidate. Note that Book 1's own Catalyst (a kid on Mars decodes the flower's message) sits at the *grand* ~1.4%, inside the grand Set-Up; its coincidence (one seed of many reaching the right person) is not the series' one coincidence, so whether it stands depends on the book-level question left open in S3.
 
-**Same page, separate layers:** this page also falls inside Book 1's own Bad Guys Close In. Each is judged within its own layer.
+**Same point, two layers:** this page also falls inside Book 1's own Bad Guys Close In. The event here must satisfy both this beat's parameters and the book beat's.
 
 ### 5. Debate (10–20%; Book 1, Vol 2, p. 400 → Book 2, Vol 1, p. 800)
 **Must be true:**
@@ -148,7 +148,7 @@ Written 2026-11-26. **Research, not decisions.** Nothing here changes the outlin
 
 **Status ✗/?** The series map's Doorway #1 is "the very first DNA Mafia forms," but the founding is placed three times (review item A5). Also, the Mafias are now Freedom's Fake Ally (adopted): at this point they are still Freedom's *ally*, so their founding can be Freedom's crossing only if the choice is shown as one made by Freedom's carriers, a robot lead among them.
 
-**Same page, separate layers:** this page is also near Book 2's own Midpoint. Each is judged within its own layer.
+**Same point, two layers:** this page is also near Book 2's own Midpoint. The event here must satisfy both this beat's parameters and the book beat's.
 
 ### 7. B-Story (starts ~27%, just after the Break into Two; converges at the Midpoint)
 **Must be true:**
@@ -212,7 +212,7 @@ Written 2026-11-26. **Research, not decisions.** Nothing here changes the outlin
 - **Harmon misalignment ✗:** Harmon places Find at exactly 50%, but the series assigns Find to Book 5. Belongs with review item A7.
 - Which assassination the series map's "an innocent man" means is still open (`TODO.md`).
 
-**Same page, separate layers:** this is also where Book 4's own Midpoint falls, just before its physical split. Each is judged within its own layer.
+**Same point, two layers:** this is also where Book 4's own Midpoint falls, just before its physical split. The event here must satisfy both this beat's parameters and the book beat's.
 
 ### 11. Bad Guys Close In (50–75%; Book 4, Vol 2 → Book 6, Vol 1, p. 500)
 **Must be true:**
@@ -245,7 +245,7 @@ Written 2026-11-26. **Research, not decisions.** Nothing here changes the outlin
 
 **Status ◐.** Book 6, Vol 1 is empty.
 
-**Same page, separate layers:** this page is also near Book 6's own Break into Two. Each is judged within its own layer.
+**Same point, two layers:** this page is also near Book 6's own Break into Two. The event here must satisfy both this beat's parameters and the book beat's.
 
 ### 13. Dark Night of the Soul (75–80%; Book 6, Vol 1, p. 500 → Vol 2, p. 200)
 **Must be true:**
@@ -274,7 +274,7 @@ Written 2026-11-26. **Research, not decisions.** Nothing here changes the outlin
 
 **Status ◐/✗.** The series map's Doorway #2 is Earthtech's full-scale assault on all the Mafias. That works as Bell's triggering *setback*, but the beat also needs the protagonists' *solution*, and none is written.
 
-**Same page, separate layers:** this page is also near Book 6's own Midpoint. Each is judged within its own layer.
+**Same point, two layers:** this page is also near Book 6's own Midpoint. The event here must satisfy both this beat's parameters and the book beat's.
 
 ### 15. Finale (80–100%; Book 6, Vol 2, p. 200 → Book 7's end)
 **Must be true:**

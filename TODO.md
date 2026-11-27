@@ -42,9 +42,23 @@ These require a deliberate call before downstream work can proceed. None can be 
 
   **Also blocked on this: a possible "in-between" book**, set after the Long Night War exile into space but before Cryptograph Helix's own opening (~3000s–3100s). The Mars terraforming era (see `CurrentNovelDocs/worldbuilding/history/Mars Terraforming - Ocean and Magnetosphere Timeline (staging).md`, added 2026-09-28) is a strong candidate setting — founding the Mars colonies from scratch, racing the magnetosphere/atmosphere buildup, maybe the actual origin of the DNA Mafias if it predates Book 1. Explicitly *not* a Hungarians-founded-Mars story — user flagged 2026-09-28 that the Hungarians will likely end up a minor faction, and that framing was still pre-Phase-3 single-nation thinking anyway. Wait for the neo-race/neo-culture model above before developing this further; only the setting/timing idea is locked in for now, not who's actually there.
 
+- [ ] **Robot main characters — several, ensemble-style (author, 2026-11-26)**
+  The Universal Design Law "The Main Character Is Always a Robot" covers this series too; the series predates the Tepenian universe, so none of its developed roles is a robot yet. The author's direction: not one solitary robot, but **several main-character robots**, as in *Southern Lights* (an ensemble whose protagonist is an idea, anchored on robots). The author has ideas for a handful of prospective robot characters. To be sorted out in detail later. Notes for that work: `plot/architecture-review-2026-11-26.md`, A1.
+
 ---
 
 ## High Priority
+
+- [ ] **Plot architecture review (2026-11-26) — items to investigate**
+  Full record, with the author's rulings: `plot/architecture-review-2026-11-26.md`. Adopted items are already applied there and in the files; these remain:
+  - **A2 — Earthtech's mind uploads** contradict the Robot Universals (no clean uploading). Fix to investigate: lossy copies that don't know they're lossy.
+  - **A3 — the Book 7 Q-Factor's rescuing coincidence** (binding law: only the Catalyst may be a coincidence). Fix to look at: the Fibonacci Flower spreads deliberately across the books, so finding a carrier is causal.
+  - **A5 — the Mafia's founding is placed three times** (series map, Book 1 Vol 2, Book 3 Vol 1).
+  - **A6 — Freedom's Pet the Dog** (the ceasefire, end of Book 5) belongs near the Midpoint (Book 4).
+  - **A7 — the archetype files disagree** (KWML states for Books 4–7 across `themes-and-structure.md`, `monomyth.md` and the book overviews; Magic Flight still in `monomyth.md`'s coda; Return stages only in the coda). A large job; wait until there's more weekly allotment.
+  - **B16 — bookend the Opening and Closing Images** (Venus gulag work shift → Earth): how is still open.
+  - **Under consideration, not decided:** B8 (Responsibility as the grand Theme Stated; the grand Catalyst) and B9 (each book's antagonist as a counterfeit of Freedom).
+  - **Which IoT assassination is the grand Mirror Moment** ("an innocent man" in the series map: the Russian man or "Elon Musk").
 
 - [ ] **Audit E-thots-by-nationality structure against the "No National Stereotypes" rule**
   The parent Tepenian Universe Timeline repo established a binding rule (`Reference/No_National_Stereotypes.md`): a faction/place's real-world national origin is a locator detail only, never an explanation for its culture, conflict, or behavior. Confirmed 2026-07-12 that this applies to Cryptograph Helix, not just Inner Tepenia. The Mafia factions and the Resistance have their own, deeper version of this issue tracked separately above under Decision Required (cross-mingled multi-city "neo-neo-race" lineage, blocked on InnerTepeniaGDD Phase 3) — this item is scoped to the E-thots-by-nationality structure specifically, which needs its own review pass for places where national stereotype is used as explanatory logic. See `feedback-no-national-stereotypes` in memory.

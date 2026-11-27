@@ -22,6 +22,8 @@ The series ends with three population streams:
 
 This dispersal IS the defeat of the Human Extinction antagonist — humanity cannot be exterminated when it occupies four distinct points in the solar system.
 
+**The dispersal is a chosen strategy, with a cost (adopted 2026-11-26).** It is not an outcome that simply happens to humanity: someone chooses to scatter, as a plan against Earthtech's extinction campaign, and pays for it. Competence shown, and a costly-positive ending. Who chooses it, and what it costs, are still to be worked out.
+
 ## Notes
 
 - Second and final book in the **Power** theme arc (Books 6–7).

@@ -109,6 +109,7 @@ Three Dan Harmon Story Circles across the Mafia faction's full arc.
 - They turn out to be an old friend and the mother of one of the "underlings"
 - He is ordered to first kill his friend, which he reluctantly does
 - He is then ordered to kill his own mother. He can't do it. He kills his own Mafia bosses instead.
+- *Series level (adopted 2026-11-26):* this choice is Freedom's grand **Moral Decision**, placed in the grand Dark Night of the Soul in Book 6 (`plot/series-map.md`, Act 3).
 
 **6. Pay** — Pay a Heavy Price
 - The entire Mafia is now after him; he must get his mother to safety

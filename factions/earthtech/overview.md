@@ -12,6 +12,10 @@ Headquartered in San Francisco. Philip K. Dick-inspired in tone and structure: m
 
 Initially a cluster of different companies with a huge internal power struggle to determine who would become Chancellor. That power struggle is part of the story's backstory and Howie's arc.
 
+> **Two notes from the plot architecture review (2026-11-26; `plot/architecture-review-2026-11-26.md`):**
+> - **Earthtech's plan across the series** is set out as an escalation ladder, one rung per book, in `plot/series-map.md` (Opposition's Plan). Adopted.
+> - **The mind uploads below conflict with the Robot Universals,** which say uploading never works cleanly (Ch. 2) and list "no uploading" among the facts the novels may not contradict (Ch. 27). A standalone-universe leftover. The fix to investigate: the copies are lossy and don't know it. To be looked at in detail later.
+
 ## What They Do
 
 - Mind-upload narcissists into android bodies as a form of "immortality" (copy-paste, not cut-paste — the original dies, the copy lives on)

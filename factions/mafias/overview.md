@@ -21,6 +21,8 @@ Some within the Mafia began questioning the ethics of what they were doing.
 
 The Mafias are not simply evil. They arose to protect people from oppressive surveillance. Their corruption is a tragedy — a corruption of a genuinely protective impulse.
 
+**Structural role (adopted 2026-11-26):** the Mafias are Freedom's series-level **Fake Ally**, in the composite's sense: first Freedom's ally, later acting against it out of their own principles, never through betrayal. See `plot/series-map.md`.
+
 **Mafiosos are honest** because there are life-and-death consequences for crossing people. Politicians face no such consequences. This creates a dark comparison: the criminals have more integrity than the law.
 
 The Mafias follow the 48 Laws of Power by necessity — it's a survival framework in a world of deadly consequence.

@@ -31,8 +31,10 @@ still open.
 Not-Departure series* (Doll-Fi/media/Audiocasts) — a separate audio-drama
 project set concurrently with this book, not a subplot of it. The ship is
 Doc's, en route to Saturn, about to be destroyed once it crosses into
-unregulated "dead space." This scene is the full extent of the two
-projects' overlap — deliberately minor, not a crossover plot. See that
+unregulated "dead space." This scene is one of several deliberate,
+subtle connections between the two projects (author, 2026-12-02), not a
+crossover plot. The full list is kept in that project's
+`background notes/connections_to_The_Cryptograph_Helix.md`. See that
 project's `Tepenian_Reinterpretation.md` §1 and
 `structure/Dev-Road-Map/02-Blocking-Decisions.md` for the other side of
 this connection.
